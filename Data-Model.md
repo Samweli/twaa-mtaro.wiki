@@ -1,0 +1,1 @@
+This page explains about twaa mtaro data model
